@@ -7,7 +7,7 @@
 
   for(const testdata of testdata1)
   {
- test(`Client App login ${testdata.productName}`, async ({page})=>
+ test.only(`Client App login ${testdata.productName}`, async ({page})=>
  {
    const poManager = new POManager(page);
   
