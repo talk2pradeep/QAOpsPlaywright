@@ -1,0 +1,13 @@
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWQyNzAyYWY4NmJhNTFhNjU0OGRjNWQiLCJ1c2VyRW1haWwiOiJyYWh1bHNoZXR0eXdAZ21haWwuY29tIiwidXNlck1vYmlsZSI6MzI0MzU0NTQzNSwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc5NzM0NzM3MSwiZXhwIjoxODI4OTA0OTcxfQ.eyGMueU3UZP-kdqIpKlmhLi-6aDYLgwwbHLbJo7G_bE
+{
+  orders: [ '6b21582be8731b3270db7310' ],
+  productOrderId: [ '6960eac0c941646b7a8b3e68' ],
+  message: 'Order Placed Successfully'
+}
+------------------------------------------------------------
+6b21582be8731b3270db7310
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OWQyNzAyYWY4NmJhNTFhNjU0OGRjNWQiLCJ1c2VyRW1haWwiOiJyYWh1bHNoZXR0eXdAZ21haWwuY29tIiwidXNlck1vYmlsZSI6MzI0MzU0NTQzNSwidXNlclJvbGUiOiJjdXN0b21lciIsImlhdCI6MTc5NzM0NzM3MSwiZXhwIjoxODI4OTA0OTcxfQ.eyGMueU3UZP-kdqIpKlmhLi-6aDYLgwwbHLbJo7G_bE
+------------------------------------------------------------
+ADIDAS ORIGINAL
+rahulshettyw@gmail.com
+Learning@830$3mK3

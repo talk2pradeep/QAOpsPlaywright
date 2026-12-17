@@ -1,0 +1,3 @@
+(node:2163) ExperimentalWarning: CommonJS module /Users/pradeepkumar/Documents/PlayWrightWork/FirstPW/node_modules/is-generator-function/index.js is loading ES Module /Users/pradeepkumar/Documents/PlayWrightWork/FirstPW/node_modules/generator-function/require.mjs using require().
+Support for loading ES Module in require() is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
