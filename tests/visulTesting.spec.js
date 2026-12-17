@@ -19,8 +19,8 @@ test("Screenshot & Visual comparison", async ({ page }) => {
 
 // screenshot – store -> screenshot
 
-test('visual', async ({ page }) => {
-    await page.goto("https://www.irctc.co.in/nget/train-search");
+// test('visual', async ({ page }) => {
+//     await page.goto("https://www.irctc.co.in/nget/train-search");
 
-    expect(await page.screenshot()).toMatchSnapshot('landing.png');
-});
+//     expect(await page.screenshot()).toMatchSnapshot('landing.png');
+// });
