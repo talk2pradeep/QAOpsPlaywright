@@ -1,28 +1,28 @@
 name: Playwright Tests
 on:
   push:
-    branches: [ main ]
+    branches: [ main, master]
   pull_request:
     branches: [ main, master ]
 jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-node@v4
+    - uses: actions/checkout@v5
+    - uses: actions/setup-node@v5
       with:
         node-version: lts/*
     - name: Install dependencies
       run: npm ci
     - name : Azure login
-      uses: azure/login@v3
+      uses: azure/login@v2
       with:
         creds: ${{ secrets.AZURE_CREDENTIALS }}
     - name: Run Playwright tests
       env:
         PLAYWRIGHT_SERVICE_URL: ${{vars.PLAYWRIGHT_SERVICE_URL}}
       run: npx playwright test --config=playwright.service.config.ts --workers=1
-    - uses: actions/upload-artifact@v5
+    - uses: actions/upload-artifact@vv
       if: ${{ !cancelled() }}
       with:
         name: playwright-report
